@@ -5,9 +5,27 @@
 **macOS может заблокировать первый запуск · macOS may block first launch**  
 [Установка и предупреждения Apple · Installation and Apple alerts (PDF)](zMIX-Install.pdf)
 
-![zMIX · Демо / Demo](screen.png)
+![zMIX + Apple Music + VLC](setup.png)
+
+*Пример расположения окон · Demo layout · [Apple Music](https://support.apple.com/ru-ru/guide/music/welcome/mac) · [VLC 2.2 · VideoLAN](https://www.videolan.org/vlc/screenshots.html)*
+
+[Разрешения macOS · macOS permissions (PDF)](zMIX-Permissions.pdf)
 
 ## Микшер для двух приложений
+
+Выберите «Музыку» на канале A и VLC на канале B. Запустите оба плеера и плавно переместите кроссфейдер.
+
+### Разрешения macOS
+
+Откройте «Системные настройки» → «Конфиденциальность и безопасность». Запустите нужную функцию и подтвердите запрос macOS. Выдавайте доступ только для тех функций, которыми пользуетесь.
+
+- **Запись экрана и системного звука.** Для сведения двух источников разрешите zMIX захват только системного звука. Микшер получает аудио выбранных приложений, меняет уровень каждого канала и выводит результат на устройство воспроизведения. Доступ к микрофону не нужен.
+
+- **Автоматизация → Музыка и VLC.** Нажмите кнопку воспроизведения на каждом канале. Подтвердите управление каждым выбранным плеером отдельно. Это позволяет zMIX проверять состояние плеера, запускать и приостанавливать воспроизведение. Для QuickTime Player и браузеров запрос зависит от выбранного источника.
+
+- **Универсальный доступ.** Для поиска кнопок воспроизведения в других приложениях, например в «Яндекс Музыке» или браузере. Для пары «Музыка» и VLC обычно достаточно автоматизации и доступа к системному звуку.
+
+Если вы уже отказали, откройте соответствующий раздел и включите приложение. В «Автоматизации» раскройте его и отметьте нужный плеер. Если записи ещё нет, повторите действие в приложении. При запросе macOS перезапустите его.
 
 ### Установка на Mac
 
@@ -43,13 +61,26 @@
 **Возможности**  
 Задайте длительность автоматического перехода или сведите источники вручную. Можно закрепить окно поверх других приложений. Управление воспроизведением зависит от плеера и браузера.
 
-**Требования и разрешения**  
-Apple silicon · macOS 26.0+  /  Разрешите захват системного аудио и автоматизацию выбранных приложений по запросу macOS. Для проверки подойдут «Музыка» и браузер с воспроизводимым звуком. Интерфейс микшера на русском.
+**Требования.** Mac с чипом Apple и macOS 26.0 или новее. Интерфейс микшера на русском языке.
 
 **Статистика и поддержка**  
 С вашего согласия приложение отправит на kostudio.art название и случайный номер первого запуска. Счётчик хранит название и хеш номера. Отказ не влияет на функции. Крестик закрывает Donate до перезапуска. Откройте или скопируйте адрес, чтобы отключить напоминание. Donate останется в меню.
 
 ## Two-app audio mixer
+
+Choose Music on deck A and VLC on deck B. Start both players and move the crossfader gradually.
+
+### macOS permissions
+
+Open System Settings → Privacy & Security. Use the feature to trigger its macOS prompt. Allow only the permissions for features you use.
+
+- **Screen & System Audio Recording.** Allow system audio only to mix two sources. zMIX captures audio from the selected apps, adjusts each channel and routes the mix to the output device. No microphone access is needed.
+
+- **Automation → Music and VLC.** Press play on each deck and approve control of each selected player separately. This lets zMIX check playback status, play and pause. QuickTime Player and browsers may also prompt when selected.
+
+- **Accessibility.** Lets zMIX find and operate playback controls in apps such as Yandex Music or a browser. Music and VLC normally need only Automation and system audio access.
+
+If you previously declined, enable the app in the relevant section. Under Automation, expand the app and enable the player. If it is missing, use the feature again. Relaunch the app if macOS asks.
 
 ### Install on Mac
 
@@ -85,8 +116,7 @@ Select different sources for channels A and B. Start playback and move the cross
 **Features**  
 Set the automatic transition duration or mix manually. Pin the mixer above other windows. Playback control depends on the player and browser.
 
-**Requirements and permissions**  
-Apple silicon · macOS 26.0+  /  Allow system audio capture and Automation for selected apps when prompted. Try Music and a browser playing audio. The mixer interface is in Russian.
+**Requirements.** Apple silicon Mac with macOS 26.0 or later. The mixer interface is in Russian.
 
 **Statistics and support**  
 With consent, the app sends its name and a random first-launch ID to kostudio.art. The counter stores the name and a hash of the ID. Declining has no effect on features. Close Donate until next launch or open or copy a wallet address to stop reminders. Donate stays in the app menu.
